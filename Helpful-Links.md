@@ -1,5 +1,6 @@
 # Learning Python
-### For beginners: I found CodeAcademy to be very helpful but will require creating a trial account and finishing the tutorial within 7 days
+### For beginners: 
+I found CodeAcademy to be very helpful but will require creating a trial account and finishing the tutorial within 7 days
 https://www.codecademy.com/learn/learn-python-3
 
 ### For experienced programmers:
